@@ -1,0 +1,125 @@
+{
+  "id": "harbour-breeze",
+  "title": "Harbour Breeze",
+  "character": "Sailor Neko",
+  "series": "Original",
+  "type": "workshop",
+  "added": "2026-12-27",
+  "price": 0,
+  "description": "A sunny day by the sea, with bobbing sailboats, paw print flags, drifting bubbles and a ship's wheel turning in the sky. The name sits on the blue boardwalk, clear of the panel gaps.",
+  "tags": [
+    "cute",
+    "cat ears",
+    "summer",
+    "sea"
+  ],
+  "colours": [
+    "blue",
+    "white"
+  ],
+  "background": {
+    "kind": "any",
+    "note": "Has its own full scene, so it works on any Steam background."
+  },
+  "credits": [
+    {
+      "role": "Render",
+      "name": "TuxedoAMV"
+    }
+  ],
+  "canvas": {
+    "w": 750,
+    "h": 1000
+  },
+  "fps": 25,
+  "frames": 100,
+  "panels": [
+    {
+      "file": "1.gif",
+      "name": "harbour_breeze_1.gif",
+      "label": "Panel 1",
+      "x": 0,
+      "y": 0,
+      "w": 150,
+      "h": 1000
+    },
+    {
+      "file": "2.gif",
+      "name": "harbour_breeze_2.gif",
+      "label": "Panel 2",
+      "x": 150,
+      "y": 0,
+      "w": 150,
+      "h": 1000
+    },
+    {
+      "file": "3.gif",
+      "name": "harbour_breeze_3.gif",
+      "label": "Panel 3",
+      "x": 300,
+      "y": 0,
+      "w": 150,
+      "h": 1000
+    },
+    {
+      "file": "4.gif",
+      "name": "harbour_breeze_4.gif",
+      "label": "Panel 4",
+      "x": 450,
+      "y": 0,
+      "w": 150,
+      "h": 1000
+    },
+    {
+      "file": "5.gif",
+      "name": "harbour_breeze_5.gif",
+      "label": "Panel 5",
+      "x": 600,
+      "y": 0,
+      "w": 150,
+      "h": 1000
+    }
+  ],
+  "text": {
+    "region": {
+      "x": 0,
+      "y": 838,
+      "w": 750,
+      "h": 160
+    },
+    "name": {
+      "default": "YOUR NAME",
+      "font": "Fredoka",
+      "x": 375,
+      "y": 938,
+      "maxWidth": 690,
+      "maxSize": 84,
+      "tracking": 0.03
+    },
+    "tagline": {
+      "default": "YOUR TAGLINE HERE",
+      "font": "Fredoka",
+      "weight": 600,
+      "y": 972,
+      "size": 18,
+      "tracking": 0.12,
+      "maxWidth": 640
+    },
+    "style": {
+      "top": "#ffffff",
+      "bottom": "#bfe4ff",
+      "outline": "#12306a",
+      "shadow": "#0c2250",
+      "glow": "#6ac4ff",
+      "tagline": "#fff3d6"
+    },
+    "effects": {
+      "shadow": 0.4,
+      "glow": 0.35,
+      "outline": 3,
+      "divider": false,
+      "shine": true
+    },
+    "avoidGaps": true
+  }
+}

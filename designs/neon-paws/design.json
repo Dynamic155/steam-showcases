@@ -1,0 +1,94 @@
+{
+  "id": "neon-paws",
+  "title": "Neon Paws",
+  "character": "Hatsune Miku",
+  "series": "Vocaloid",
+  "type": "featured",
+  "added": "2026-12-27",
+  "price": 0,
+  "description": "A city at midnight lit by flickering neon: a cat eared ring, paw prints, music notes and equaliser bars that move with the loop. Your name glows on the counter in front.",
+  "tags": [
+    "neon",
+    "music",
+    "city",
+    "cat ears",
+    "night"
+  ],
+  "colours": [
+    "teal",
+    "pink",
+    "purple"
+  ],
+  "background": {
+    "kind": "any",
+    "note": "Has its own full scene, so it works on any Steam background."
+  },
+  "credits": [
+    {
+      "role": "Render",
+      "name": "Nanavi (nanavichan)"
+    },
+    {
+      "role": "Character",
+      "name": "Hatsune Miku by Crypton Future Media"
+    }
+  ],
+  "canvas": {
+    "w": 630,
+    "h": 800
+  },
+  "fps": 25,
+  "frames": 100,
+  "panels": [
+    {
+      "file": "1.gif",
+      "name": "neon_paws_1.gif",
+      "label": "Main panel",
+      "x": 0,
+      "y": 0,
+      "w": 630,
+      "h": 800
+    }
+  ],
+  "text": {
+    "region": {
+      "x": 0,
+      "y": 686,
+      "w": 630,
+      "h": 98
+    },
+    "name": {
+      "default": "YOUR NAME",
+      "font": "Audiowide",
+      "x": 315,
+      "y": 743,
+      "maxWidth": 540,
+      "maxSize": 48,
+      "tracking": 0.03
+    },
+    "tagline": {
+      "default": "YOUR TAGLINE HERE",
+      "font": "Montserrat",
+      "weight": 600,
+      "y": 770,
+      "size": 13,
+      "tracking": 0.28,
+      "maxWidth": 480
+    },
+    "style": {
+      "top": "#ffffff",
+      "bottom": "#7cecff",
+      "outline": "#3a0c66",
+      "shadow": "#0a0418",
+      "glow": "#ff4ab8",
+      "tagline": "#ffdcf4"
+    },
+    "effects": {
+      "shadow": 0.4,
+      "glow": 0.8,
+      "outline": 2.4,
+      "divider": true,
+      "shine": true
+    }
+  }
+}
