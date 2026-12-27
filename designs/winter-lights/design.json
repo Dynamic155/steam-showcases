@@ -1,0 +1,28 @@
+{
+  "id": "winter-lights",
+  "title": "Winter Lights",
+  "character": "Taiga Aisaka",
+  "series": "Toradora!",
+  "type": "featured",
+  "added": "2026-12-27",
+  "price": 0,
+  "description": "A snowy street at night with twinkling string lights, glowing windows and a slow snowflake ring. Her breath shows in the cold, and your name sits on the brick wall in front.",
+  "tags": ["winter", "snow", "night", "cosy"],
+  "colours": ["purple", "red", "yellow"],
+  "background": { "kind": "any", "note": "Has its own full scene, so it works on any Steam background." },
+  "credits": [
+    { "role": "Render", "name": "ancientmagus123" },
+    { "role": "Character", "name": "Toradora! by Yuyuko Takemiya and Yasu" }
+  ],
+  "canvas": { "w": 630, "h": 800 },
+  "fps": 25,
+  "frames": 100,
+  "panels": [{ "file": "1.gif", "name": "winter_lights_1.gif", "label": "Main panel", "x": 0, "y": 0, "w": 630, "h": 800 }],
+  "text": {
+    "region": { "x": 0, "y": 676, "w": 630, "h": 124 },
+    "name": { "default": "Your Name", "font": "Pacifico", "x": 315, "y": 752, "maxWidth": 540, "maxSize": 50, "tracking": 0 },
+    "tagline": { "default": "YOUR TAGLINE HERE", "font": "Montserrat", "weight": 600, "y": 784, "size": 13, "tracking": 0.28, "maxWidth": 480 },
+    "style": { "top": "#fffdf2", "bottom": "#ffc766", "outline": "#3a1424", "shadow": "#140a20", "glow": "#ff9a3c", "tagline": "#fff0dc" },
+    "effects": { "shadow": 0.5, "glow": 0.55, "outline": 2.4, "divider": true, "shine": true }
+  }
+}
