@@ -1,0 +1,31 @@
+{
+  "id": "crimson-strike",
+  "title": "Crimson Strike",
+  "character": "Taiga Aisaka",
+  "series": "Toradora!",
+  "type": "artwork",
+  "added": "2026-12-27",
+  "price": 0,
+  "description": "Bold red and gold, with turning rays, torn stripes and glowing slashes that cut across the scene. The wooden sword reaches over into the side panel.",
+  "tags": ["bold", "action", "sparks"],
+  "colours": ["red", "yellow", "black"],
+  "background": { "kind": "any", "note": "Has its own full scene, so it works on any Steam background. Dark or red ones suit it best." },
+  "credits": [
+    { "role": "Render", "name": "render-sama" },
+    { "role": "Character", "name": "Toradora! by Yuyuko Takemiya and Yasu" }
+  ],
+  "canvas": { "w": 614, "h": 750 },
+  "fps": 25,
+  "frames": 100,
+  "panels": [
+    { "file": "1_main.gif", "name": "crimson_strike_1_main.gif", "label": "Main panel", "x": 0, "y": 0, "w": 506, "h": 750 },
+    { "file": "2_side.gif", "name": "crimson_strike_2_side.gif", "label": "Side panel", "x": 514, "y": 0, "w": 100, "h": 750 }
+  ],
+  "text": {
+    "region": { "x": 0, "y": 620, "w": 506, "h": 130 },
+    "name": { "default": "YOUR NAME", "font": "Dela Gothic One", "x": 246, "y": 711, "maxWidth": 420, "maxSize": 50, "tracking": 0.02 },
+    "tagline": { "default": "YOUR TAGLINE HERE", "font": "Montserrat", "weight": 600, "y": 736, "size": 13, "tracking": 0.26, "maxWidth": 420 },
+    "style": { "top": "#fffbe6", "bottom": "#ffb83c", "outline": "#5a0a18", "shadow": "#0c0206", "glow": "#ff5a28", "tagline": "#fff1d6" },
+    "effects": { "shadow": 0.4, "glow": 0.5, "outline": 2.6, "divider": true, "shine": true }
+  }
+}
