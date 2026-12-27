@@ -1,0 +1,8 @@
+.git
+node_modules
+data
+test
+tools
+.env
+*.md
+!public/**/*.md

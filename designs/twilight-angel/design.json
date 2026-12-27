@@ -1,0 +1,102 @@
+{
+  "id": "twilight-angel",
+  "title": "Twilight Angel",
+  "character": "Yui",
+  "series": "Sword Art Online",
+  "type": "artwork",
+  "added": "2026-12-26",
+  "price": 0,
+  "description": "An angel reaches out above glowing clouds, with a turning halo of light, slow crystals, falling feathers and a faint aurora.",
+  "tags": [
+    "sky",
+    "wings",
+    "crystals",
+    "soft"
+  ],
+  "colours": [
+    "purple",
+    "pink",
+    "blue"
+  ],
+  "background": {
+    "kind": "any",
+    "note": "Has its own full scene, so it works on any Steam background."
+  },
+  "credits": [
+    {
+      "role": "Render",
+      "name": "SoulOdin-kun"
+    },
+    {
+      "role": "Character",
+      "name": "Sword Art Online by Reki Kawahara"
+    }
+  ],
+  "canvas": {
+    "w": 614,
+    "h": 750
+  },
+  "fps": 25,
+  "frames": 100,
+  "panels": [
+    {
+      "file": "1_main.gif",
+      "name": "twilight_angel_1_main.gif",
+      "label": "Main panel",
+      "x": 0,
+      "y": 0,
+      "w": 506,
+      "h": 750
+    },
+    {
+      "file": "2_side.gif",
+      "name": "twilight_angel_2_side.gif",
+      "label": "Side panel",
+      "x": 514,
+      "y": 0,
+      "w": 100,
+      "h": 750
+    }
+  ],
+  "text": {
+    "region": {
+      "x": 0,
+      "y": 560,
+      "w": 506,
+      "h": 190
+    },
+    "name": {
+      "default": "YOUR NAME",
+      "font": "Cinzel Decorative",
+      "x": 253,
+      "y": 681,
+      "maxWidth": 415,
+      "maxSize": 74,
+      "tracking": 0.05
+    },
+    "tagline": {
+      "default": "YOUR TAGLINE HERE",
+      "font": "Montserrat",
+      "weight": 500,
+      "y": 714,
+      "size": 14.5,
+      "tracking": 0.34,
+      "maxWidth": 440
+    },
+    "style": {
+      "top": "#ffffff",
+      "bottom": "#ffd9a6",
+      "outline": "#4b2370",
+      "shadow": "#4a2a78",
+      "glow": "#c88aff",
+      "tagline": "#fff6ea"
+    },
+    "effects": {
+      "shadow": 0.8,
+      "glow": 0.25,
+      "outline": 1.7,
+      "divider": true,
+      "shine": true
+    }
+  }
+}

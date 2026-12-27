@@ -1,0 +1,102 @@
+{
+  "id": "red-sun-angel",
+  "title": "Red Sun Angel",
+  "character": "Angel Devil",
+  "series": "Chainsaw Man",
+  "type": "artwork",
+  "added": "2026-12-26",
+  "price": 0,
+  "description": "A quiet dusk over still water. White wings settle in front of a huge red sun while crows, feathers and embers drift past the spider lilies.",
+  "tags": [
+    "dusk",
+    "wings",
+    "flowers",
+    "moody"
+  ],
+  "colours": [
+    "red",
+    "orange",
+    "teal"
+  ],
+  "background": {
+    "kind": "any",
+    "note": "Has its own full scene, so it works on any Steam background."
+  },
+  "credits": [
+    {
+      "role": "Render",
+      "name": "Lunuel"
+    },
+    {
+      "role": "Character",
+      "name": "Chainsaw Man by Tatsuki Fujimoto"
+    }
+  ],
+  "canvas": {
+    "w": 614,
+    "h": 750
+  },
+  "fps": 25,
+  "frames": 100,
+  "panels": [
+    {
+      "file": "1_main.gif",
+      "name": "red_sun_angel_1_main.gif",
+      "label": "Main panel",
+      "x": 0,
+      "y": 0,
+      "w": 506,
+      "h": 750
+    },
+    {
+      "file": "2_side.gif",
+      "name": "red_sun_angel_2_side.gif",
+      "label": "Side panel",
+      "x": 514,
+      "y": 0,
+      "w": 100,
+      "h": 750
+    }
+  ],
+  "text": {
+    "region": {
+      "x": 0,
+      "y": 520,
+      "w": 506,
+      "h": 230
+    },
+    "name": {
+      "default": "YOUR NAME",
+      "font": "Anton",
+      "x": 253,
+      "y": 681,
+      "maxWidth": 415,
+      "maxSize": 86,
+      "tracking": 0.09
+    },
+    "tagline": {
+      "default": "YOUR TAGLINE HERE",
+      "font": "Montserrat",
+      "weight": 500,
+      "y": 714,
+      "size": 14.5,
+      "tracking": 0.34,
+      "maxWidth": 440
+    },
+    "style": {
+      "top": "#fffaf0",
+      "bottom": "#ffc9a8",
+      "outline": "#3a0812",
+      "shadow": "#0a0e16",
+      "glow": "#ff5a3c",
+      "tagline": "#fff6ea"
+    },
+    "effects": {
+      "shadow": 0.8,
+      "glow": 0.25,
+      "outline": 1.7,
+      "divider": true,
+      "shine": true
+    }
+  }
+}
