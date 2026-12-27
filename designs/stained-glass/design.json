@@ -1,0 +1,93 @@
+{
+  "id": "stained-glass",
+  "title": "Stained Glass",
+  "character": "Felix Argyle",
+  "series": "Re:Zero",
+  "type": "featured",
+  "added": "2026-12-27",
+  "price": 0,
+  "description": "A round stained glass window glows as light travels through its panes, with soft beams, floating dust and candles that flicker. Your name sits inside a gold frame.",
+  "tags": [
+    "elegant",
+    "cat ears",
+    "candles",
+    "soft"
+  ],
+  "colours": [
+    "blue",
+    "white",
+    "yellow"
+  ],
+  "background": {
+    "kind": "any",
+    "note": "Has its own full scene, so it works on any Steam background."
+  },
+  "credits": [
+    {
+      "role": "Render",
+      "name": "StrikeGalaxy"
+    },
+    {
+      "role": "Character",
+      "name": "Re:Zero by Tappei Nagatsuki and Shinichirou Otsuka"
+    }
+  ],
+  "canvas": {
+    "w": 630,
+    "h": 800
+  },
+  "fps": 25,
+  "frames": 100,
+  "panels": [
+    {
+      "file": "1.gif",
+      "name": "stained_glass_1.gif",
+      "label": "Main panel",
+      "x": 0,
+      "y": 0,
+      "w": 630,
+      "h": 800
+    }
+  ],
+  "text": {
+    "region": {
+      "x": 26,
+      "y": 684,
+      "w": 578,
+      "h": 96
+    },
+    "name": {
+      "default": "Your Name",
+      "font": "Cinzel Decorative",
+      "x": 315,
+      "y": 739,
+      "maxWidth": 500,
+      "maxSize": 46,
+      "tracking": 0.02
+    },
+    "tagline": {
+      "default": "YOUR TAGLINE HERE",
+      "font": "Montserrat",
+      "weight": 600,
+      "y": 766,
+      "size": 12,
+      "tracking": 0.26,
+      "maxWidth": 460
+    },
+    "style": {
+      "top": "#fffdf0",
+      "bottom": "#f4c45c",
+      "outline": "#0c1030",
+      "shadow": "#060820",
+      "glow": "#5aa0ff",
+      "tagline": "#e6ecff"
+    },
+    "effects": {
+      "shadow": 0.4,
+      "glow": 0.55,
+      "outline": 2.2,
+      "divider": true,
+      "shine": true
+    }
+  }
+}

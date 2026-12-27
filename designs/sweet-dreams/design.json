@@ -1,0 +1,99 @@
+{
+  "id": "sweet-dreams",
+  "title": "Sweet Dreams",
+  "character": "Sleepy Neko",
+  "series": "Original",
+  "type": "artwork",
+  "added": "2026-12-27",
+  "price": 0,
+  "description": "A pastel night sky with a big soft moon, drifting clouds, hanging stars and a little sheep hopping by. Sleepy letters float up while the name rests on a stitched quilt.",
+  "tags": [
+    "cute",
+    "cat ears",
+    "dreamy",
+    "night",
+    "soft"
+  ],
+  "colours": [
+    "purple",
+    "pink",
+    "blue"
+  ],
+  "background": {
+    "kind": "any",
+    "note": "Has its own full scene, so it works on any Steam background."
+  },
+  "credits": [
+    {
+      "role": "Artist",
+      "name": "Unknown. If you know who made it, please tell us so we can add them"
+    }
+  ],
+  "canvas": {
+    "w": 614,
+    "h": 750
+  },
+  "fps": 25,
+  "frames": 100,
+  "panels": [
+    {
+      "file": "1_main.gif",
+      "name": "sweet_dreams_1_main.gif",
+      "label": "Main panel",
+      "x": 0,
+      "y": 0,
+      "w": 506,
+      "h": 750
+    },
+    {
+      "file": "2_side.gif",
+      "name": "sweet_dreams_2_side.gif",
+      "label": "Side panel",
+      "x": 514,
+      "y": 0,
+      "w": 100,
+      "h": 750
+    }
+  ],
+  "text": {
+    "region": {
+      "x": 0,
+      "y": 640,
+      "w": 506,
+      "h": 110
+    },
+    "name": {
+      "default": "Your Name",
+      "font": "Comfortaa",
+      "x": 253,
+      "y": 701,
+      "maxWidth": 440,
+      "maxSize": 50,
+      "tracking": 0.01
+    },
+    "tagline": {
+      "default": "your tagline here",
+      "font": "Fredoka",
+      "weight": 600,
+      "y": 731,
+      "size": 16,
+      "tracking": 0.12,
+      "maxWidth": 430
+    },
+    "style": {
+      "top": "#ffffff",
+      "bottom": "#ffc8e4",
+      "outline": "#2e2468",
+      "shadow": "#1c1448",
+      "glow": "#ff9cd4",
+      "tagline": "#ffeec8"
+    },
+    "effects": {
+      "shadow": 0.35,
+      "glow": 0.45,
+      "outline": 2.6,
+      "divider": true,
+      "shine": true
+    }
+  }
+}

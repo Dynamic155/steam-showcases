@@ -1,0 +1,130 @@
+{
+  "id": "festival-knight",
+  "title": "Festival Knight",
+  "character": "Astolfo",
+  "series": "Fate/Apocrypha",
+  "type": "workshop",
+  "added": "2026-12-27",
+  "price": 0,
+  "description": "A castle festival at dusk, with fireworks, sky lanterns, falling petals and a cape that moves in the wind. The name sits on a red velvet drape, clear of the panel gaps.",
+  "tags": [
+    "fantasy",
+    "castle",
+    "fireworks",
+    "night"
+  ],
+  "colours": [
+    "blue",
+    "red",
+    "pink"
+  ],
+  "background": {
+    "kind": "any",
+    "note": "Has its own full scene, so it works on any Steam background."
+  },
+  "credits": [
+    {
+      "role": "Render",
+      "name": "Unknown. If you know who made it, please tell us so we can add them"
+    },
+    {
+      "role": "Character",
+      "name": "Fate/Apocrypha by TYPE-MOON"
+    }
+  ],
+  "canvas": {
+    "w": 750,
+    "h": 1000
+  },
+  "fps": 25,
+  "frames": 100,
+  "panels": [
+    {
+      "file": "1.gif",
+      "name": "festival_knight_1.gif",
+      "label": "Panel 1",
+      "x": 0,
+      "y": 0,
+      "w": 150,
+      "h": 1000
+    },
+    {
+      "file": "2.gif",
+      "name": "festival_knight_2.gif",
+      "label": "Panel 2",
+      "x": 150,
+      "y": 0,
+      "w": 150,
+      "h": 1000
+    },
+    {
+      "file": "3.gif",
+      "name": "festival_knight_3.gif",
+      "label": "Panel 3",
+      "x": 300,
+      "y": 0,
+      "w": 150,
+      "h": 1000
+    },
+    {
+      "file": "4.gif",
+      "name": "festival_knight_4.gif",
+      "label": "Panel 4",
+      "x": 450,
+      "y": 0,
+      "w": 150,
+      "h": 1000
+    },
+    {
+      "file": "5.gif",
+      "name": "festival_knight_5.gif",
+      "label": "Panel 5",
+      "x": 600,
+      "y": 0,
+      "w": 150,
+      "h": 1000
+    }
+  ],
+  "text": {
+    "region": {
+      "x": 0,
+      "y": 846,
+      "w": 750,
+      "h": 152
+    },
+    "name": {
+      "default": "YOUR NAME",
+      "font": "Playfair Display",
+      "x": 375,
+      "y": 934,
+      "maxWidth": 690,
+      "maxSize": 80,
+      "tracking": 0.03
+    },
+    "tagline": {
+      "default": "YOUR TAGLINE HERE",
+      "font": "Montserrat",
+      "weight": 600,
+      "y": 966,
+      "size": 15,
+      "tracking": 0.18,
+      "maxWidth": 640
+    },
+    "style": {
+      "top": "#fffdf0",
+      "bottom": "#f4c260",
+      "outline": "#3c0818",
+      "shadow": "#24040e",
+      "glow": "#ffb24a",
+      "tagline": "#ffeccc"
+    },
+    "effects": {
+      "shadow": 0.45,
+      "glow": 0.4,
+      "outline": 2.8,
+      "divider": false,
+      "shine": true
+    },
+    "avoidGaps": true
+  }
+}
